@@ -58,8 +58,8 @@ def prepare_time_series(
 
 if __name__ == "__main__":
     prepare_time_series(
-        input_path=Path("data/practice-data.csv"),
-        output_path=Path("output/clean_series.csv"),
+        input_path=Path("practice-data.csv"),
+        output_path=Path("clean_series.csv"),
         expected_step_days=1,
     )
-    print("Done: saved output/clean_series.csv")
+    print("Done: saved /clean_series.csv")
