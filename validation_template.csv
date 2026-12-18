@@ -1,4 +1,0 @@
-Test ID,Test Case,Expected,Observed,Pass/Fail,Evidence
-T01,Normal input,"160 rows sorted by (sku, date); 0 missing values; causal gap flags computed without lookahead.","160 rows sorted by (sku, date); 0 nulls; 0 duplicates; 0 gaps flagged (days_since_prev_obs = 1 for all post-initial rows).",PASS,"clean_series.csv generated from practice-data.csv (SKU-01: 54, SKU-02: 53, SKU-03: 53)."
-T02,Missing or empty input,Pipeline rejects empty dataset with ValueError rather than writing a silent empty output.,"Raised ValueError: ""Input dataset is empty.""",PASS,Synthetic empty DataFrame validation test.
-T03,Constraint violation,Pipeline rejects negative demand (units = -5) with ValueError before exporting output.,"Raised ValueError: ""Constraint violation: negative units detected.""",PASS,"Synthetic negative-unit row test (SKU-01, 2026-01-01, units=-5)."
