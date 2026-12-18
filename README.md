@@ -1,0 +1,2 @@
+# ml_internship_swynex_technologies_2026_task1_time-series
+MACHINE LEARNING DEMAND FORECASTING PROJECT TASK -1 SWYNEX TECHNOLOGIES
